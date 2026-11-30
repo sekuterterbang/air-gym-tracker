@@ -1,0 +1,11 @@
+# Do not commit personal data, local secrets or generated artifacts
+.env
+.env.*
+!.env.example
+.netlify/
+.DS_Store
+__pycache__/
+node_modules/
+qa/browser-evidence/
+*backup*.json
+*.local.json

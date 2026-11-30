@@ -41,6 +41,27 @@ A local-first fitness tracking application designed for a smarter, more personal
 - **Backup & Restore** — Export and restore workout data.
 - **Local-first Privacy** — Store personal workout data on your own device.
 
+## Application Showcase
+
+Explore the mobile interface of Air Gym Tracker — from workout planning and exercise guidance to progress tracking and reporting.
+
+> Screenshots illustrate the application interface and may contain example workout records.
+
+| Dashboard | Active Workout | Training Calendar |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01-dashboard.png" width="240"> | <img src="docs/screenshots/06-active-workout.png" width="240"> | <img src="docs/screenshots/09-training-calendar.png" width="240"> |
+
+| Exercise Library | Exercise Instructions | Routine Builder |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/11-exercise-library.png" width="240"> | <img src="docs/screenshots/12b-exercise-instructions.png" width="240"> | <img src="docs/screenshots/19-routine-builder.png" width="240"> |
+
+| Training Progress | Training Report | Settings & Data |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/13-training-progress.png" width="240"> | <img src="docs/screenshots/15-training-report.png" width="240"> | <img src="docs/screenshots/21-settings-data.png" width="240"> |
+
+---
+
+
 ## Quality Assurance
 
 [![Air Gym Tracker QA](https://github.com/sekuterterbang/air-gym-tracker/actions/workflows/qa.yml/badge.svg)](https://github.com/sekuterterbang/air-gym-tracker/actions/workflows/qa.yml)

@@ -1,0 +1,33 @@
+PASS C01 All scripts initialize in mock runtime: All script blocks executed; DOM/storage simulated.
+PASS C02 Dataset IDs unique and custom exercises preserved: 1,324 source records + 5 custom entries
+PASS C03 Exercise lookup and Indonesian search: ID, alias, negative query verified
+PASS C04 Clock, duration, HTML escaping: Boundary and escape assertions
+PASS Q01 Fresh user has no private history; generic templates only: workouts=0; 8 generic system templates only, no recorded weights/reps
+PASS Q02 No remote endpoint or fetch in photo module: Endpoint empty; no deployed proxy in candidate
+PASS I01 Template -> active session; state persists: 3 sets and original targets; state serialized
+PASS I02 Add exercise and reorder without losing sets: 2 exercises, order changed, original sets intact
+PASS Q03 Pause and resume through actual click listener: 5 paused seconds excluded from elapsed clock
+PASS Q04 Full swipe deletes one set through registered touch listeners: 3 -> 2 sets; full-swipe actual handler
+PASS R01 Short swipe opens affordance, does not delete: 3 sets remain, partial swipe opens control
+PASS Q05 Cancelled gesture does not delete: 3 sets remain, gesture transform reset
+PASS R02 Last set protected from deletion: 1 set remains
+PASS I03 Complete set -> rest timer -> next set: 5s set; 60s rest; skipped after 4s; next set active
+PASS Q11 Active rest restored after state reload and paused duration excluded: 50s remaining restored; pause 5s excluded from rest elapsed
+PASS I04 Complete workout -> history, PR and calendar stats: 1 workout, 1 completed set, 10kg PR, export selection
+PASS R03 Workout persistence survives state reload: History and routine reloaded from localStorage adapter
+PASS R04 Favorite toggles and persists: Add/remove favorite
+PASS R05 Smart set warmup does not trigger PR badge: Warmup excluded; heavier working set recognized
+PASS Q10 PR dashboard excludes warmups and resolves equal-weight ties: 100kg warmup excluded; 10kg × 15 wins tie
+PASS Q06 Backup rejects malformed/prototype pollution/unsafe IDs: 3 negative fixtures rejected
+PASS Q07 Valid workout backup accepted; endpoint stripped: Workout retained; endpoint empty; rest minimum 180s
+PASS R07 Backup preserves four-week planner and valid template IDs: Four cycles kept, invalid template reference filtered
+PASS I05 Progress photo store/read metadata and delete (mock IndexedDB): Binary stored separately, listed, then blob and metadata removed
+PASS Q08 Invalid photo input rejected before any write: Non-image data rejected; no write
+PASS Q09 Photo transaction failure returns rejection, no partial writes: Injected storage failure: 0 additional records
+PASS I06 Clear data removes photo bytes and workout state: Both stores cleared in mock runtime
+PASS R06 Version and translated dataset remain consistent: RC version, Indonesian instruction preserved
+PASS S01 All JavaScript files pass Node syntax check: 23 files passed node --check
+PASS S02 HTML script references resolve and preserve order: 23 classic scripts in declared load order
+PASS S03 Media paths resolve; no absent asset references: 1329 image references; 1329 video references (full)
+PASS S04 No live network endpoint and restrictive CSP: CSP configured, remote backend excluded
+{"PASS":32,"FAIL":0}

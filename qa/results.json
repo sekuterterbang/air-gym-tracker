@@ -1,0 +1,234 @@
+{
+  "edition": "full",
+  "environment": "Node v22.16.0 VM mock DOM/localStorage/IndexedDB; not a browser",
+  "summary": {
+    "PASS": 32,
+    "FAIL": 0
+  },
+  "results": [
+    {
+      "id": "C01",
+      "level": "Component",
+      "name": "All scripts initialize in mock runtime",
+      "status": "PASS",
+      "evidence": "All script blocks executed; DOM/storage simulated."
+    },
+    {
+      "id": "C02",
+      "level": "Component",
+      "name": "Dataset IDs unique and custom exercises preserved",
+      "status": "PASS",
+      "evidence": "1,324 source records + 5 custom entries"
+    },
+    {
+      "id": "C03",
+      "level": "Component",
+      "name": "Exercise lookup and Indonesian search",
+      "status": "PASS",
+      "evidence": "ID, alias, negative query verified"
+    },
+    {
+      "id": "C04",
+      "level": "Component",
+      "name": "Clock, duration, HTML escaping",
+      "status": "PASS",
+      "evidence": "Boundary and escape assertions"
+    },
+    {
+      "id": "Q01",
+      "level": "Confirmation",
+      "name": "Fresh user has no private history; generic templates only",
+      "status": "PASS",
+      "evidence": "workouts=0; 8 generic system templates only, no recorded weights/reps"
+    },
+    {
+      "id": "Q02",
+      "level": "Confirmation",
+      "name": "No remote endpoint or fetch in photo module",
+      "status": "PASS",
+      "evidence": "Endpoint empty; no deployed proxy in candidate"
+    },
+    {
+      "id": "I01",
+      "level": "Integration",
+      "name": "Template -> active session; state persists",
+      "status": "PASS",
+      "evidence": "3 sets and original targets; state serialized"
+    },
+    {
+      "id": "I02",
+      "level": "Integration",
+      "name": "Add exercise and reorder without losing sets",
+      "status": "PASS",
+      "evidence": "2 exercises, order changed, original sets intact"
+    },
+    {
+      "id": "Q03",
+      "level": "Confirmation",
+      "name": "Pause and resume through actual click listener",
+      "status": "PASS",
+      "evidence": "5 paused seconds excluded from elapsed clock"
+    },
+    {
+      "id": "Q04",
+      "level": "Confirmation",
+      "name": "Full swipe deletes one set through registered touch listeners",
+      "status": "PASS",
+      "evidence": "3 -> 2 sets; full-swipe actual handler"
+    },
+    {
+      "id": "R01",
+      "level": "Regression",
+      "name": "Short swipe opens affordance, does not delete",
+      "status": "PASS",
+      "evidence": "3 sets remain, partial swipe opens control"
+    },
+    {
+      "id": "Q05",
+      "level": "Confirmation",
+      "name": "Cancelled gesture does not delete",
+      "status": "PASS",
+      "evidence": "3 sets remain, gesture transform reset"
+    },
+    {
+      "id": "R02",
+      "level": "Regression",
+      "name": "Last set protected from deletion",
+      "status": "PASS",
+      "evidence": "1 set remains"
+    },
+    {
+      "id": "I03",
+      "level": "Integration",
+      "name": "Complete set -> rest timer -> next set",
+      "status": "PASS",
+      "evidence": "5s set; 60s rest; skipped after 4s; next set active"
+    },
+    {
+      "id": "Q11",
+      "level": "Confirmation",
+      "name": "Active rest restored after state reload and paused duration excluded",
+      "status": "PASS",
+      "evidence": "50s remaining restored; pause 5s excluded from rest elapsed"
+    },
+    {
+      "id": "I04",
+      "level": "Integration",
+      "name": "Complete workout -> history, PR and calendar stats",
+      "status": "PASS",
+      "evidence": "1 workout, 1 completed set, 10kg PR, export selection"
+    },
+    {
+      "id": "R03",
+      "level": "Regression",
+      "name": "Workout persistence survives state reload",
+      "status": "PASS",
+      "evidence": "History and routine reloaded from localStorage adapter"
+    },
+    {
+      "id": "R04",
+      "level": "Regression",
+      "name": "Favorite toggles and persists",
+      "status": "PASS",
+      "evidence": "Add/remove favorite"
+    },
+    {
+      "id": "R05",
+      "level": "Regression",
+      "name": "Smart set warmup does not trigger PR badge",
+      "status": "PASS",
+      "evidence": "Warmup excluded; heavier working set recognized"
+    },
+    {
+      "id": "Q10",
+      "level": "Confirmation",
+      "name": "PR dashboard excludes warmups and resolves equal-weight ties",
+      "status": "PASS",
+      "evidence": "100kg warmup excluded; 10kg × 15 wins tie"
+    },
+    {
+      "id": "Q06",
+      "level": "Confirmation",
+      "name": "Backup rejects malformed/prototype pollution/unsafe IDs",
+      "status": "PASS",
+      "evidence": "3 negative fixtures rejected"
+    },
+    {
+      "id": "Q07",
+      "level": "Confirmation",
+      "name": "Valid workout backup accepted; endpoint stripped",
+      "status": "PASS",
+      "evidence": "Workout retained; endpoint empty; rest minimum 180s"
+    },
+    {
+      "id": "R07",
+      "level": "Regression",
+      "name": "Backup preserves four-week planner and valid template IDs",
+      "status": "PASS",
+      "evidence": "Four cycles kept, invalid template reference filtered"
+    },
+    {
+      "id": "I05",
+      "level": "Integration",
+      "name": "Progress photo store/read metadata and delete (mock IndexedDB)",
+      "status": "PASS",
+      "evidence": "Binary stored separately, listed, then blob and metadata removed"
+    },
+    {
+      "id": "Q08",
+      "level": "Confirmation",
+      "name": "Invalid photo input rejected before any write",
+      "status": "PASS",
+      "evidence": "Non-image data rejected; no write"
+    },
+    {
+      "id": "Q09",
+      "level": "Confirmation",
+      "name": "Photo transaction failure returns rejection, no partial writes",
+      "status": "PASS",
+      "evidence": "Injected storage failure: 0 additional records"
+    },
+    {
+      "id": "I06",
+      "level": "Integration",
+      "name": "Clear data removes photo bytes and workout state",
+      "status": "PASS",
+      "evidence": "Both stores cleared in mock runtime"
+    },
+    {
+      "id": "R06",
+      "level": "Regression",
+      "name": "Version and translated dataset remain consistent",
+      "status": "PASS",
+      "evidence": "RC version, Indonesian instruction preserved"
+    },
+    {
+      "id": "S01",
+      "level": "Static system",
+      "name": "All JavaScript files pass Node syntax check",
+      "status": "PASS",
+      "evidence": "23 files passed node --check"
+    },
+    {
+      "id": "S02",
+      "level": "Static system",
+      "name": "HTML script references resolve and preserve order",
+      "status": "PASS",
+      "evidence": "23 classic scripts in declared load order"
+    },
+    {
+      "id": "S03",
+      "level": "Static system",
+      "name": "Media paths resolve; no absent asset references",
+      "status": "PASS",
+      "evidence": "1329 image references; 1329 video references (full)"
+    },
+    {
+      "id": "S04",
+      "level": "Static system",
+      "name": "No live network endpoint and restrictive CSP",
+      "status": "PASS",
+      "evidence": "CSP configured, remote backend excluded"
+    }
+  ]
+}

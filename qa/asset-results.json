@@ -1,0 +1,57 @@
+{
+  "method": "Byte equality/SHA-256 against V9 source. PIL full image decode. MP4 top-level box structure check, not browser playback.",
+  "tests": [
+    {
+      "id": "A01",
+      "name": "Non-media dataset records preserved",
+      "status": "PASS",
+      "evidence": "1324 original and 1324 candidate; mismatches 0"
+    },
+    {
+      "id": "A02",
+      "name": "Full media byte-for-byte equality",
+      "status": "PASS",
+      "evidence": "1,324 thumbnails + 1,324 videos, attribution unchanged; mismatches 0"
+    },
+    {
+      "id": "A03",
+      "name": "Full thumbnail image decoding",
+      "status": "PASS",
+      "evidence": "1324/1324 decoded using PIL; failures []"
+    },
+    {
+      "id": "A04",
+      "name": "MP4 box integrity",
+      "status": "PASS",
+      "evidence": "1324/1324 files pass ftyp/moov/mdat and length validation; failures []"
+    },
+    {
+      "id": "A05",
+      "name": "Pose overlays + original reference assets",
+      "status": "PASS",
+      "evidence": "24 logical embedded overlays + 21 original pose files; both editions identical bytes and decoded; failures 0"
+    },
+    {
+      "id": "A06",
+      "name": "App icon",
+      "status": "PASS",
+      "evidence": "Original PNG preserved in both packages"
+    },
+    {
+      "id": "A07",
+      "name": "Video sample full decode (ffmpeg)",
+      "status": "PASS",
+      "evidence": "13/13 evenly spaced files decoded; IDs 0001, 0035, 1457, 1635, 0258, 0333, 3546, 1745, 0526, 0869, 2208, 0772, 0858; failures []"
+    },
+    {
+      "id": "A08",
+      "name": "Public excluded restricted exercise media",
+      "status": "PASS",
+      "evidence": "No Gym visual exercise thumbnails/videos included; all source text records retained."
+    }
+  ],
+  "summary": {
+    "PASS": 8,
+    "FAIL": 0
+  }
+}

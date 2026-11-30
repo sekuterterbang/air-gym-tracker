@@ -61,3 +61,34 @@ Full user acceptance testing and post-deployment validation remain pending.
 V10 is currently a release candidate. Public distribution of third-party exercise media is subject to licensing verification.
 
 ---
+
+## Quick Access
+
+<div align="center">
+
+[![Try Online](https://img.shields.io/badge/TRY_ONLINE-Launch_App-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sekuterterbang.github.io/air-gym-tracker/)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Releases-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sekuterterbang/air-gym-tracker/releases)
+
+</div>
+
+### Option 1 — Try Online
+
+Open Air Gym Tracker directly in your browser.
+No installation or account registration required.
+
+### Option 2 — Download and Run Locally
+
+1. Download the available release.
+2. Extract the ZIP file.
+3. Follow the instructions in `MULAI_DI_SINI.md`.
+4. Launch the application on your device.
+
+### Need Help?
+
+- [Getting Started](MULAI_DI_SINI.md)
+- [Application Guide](docs/TRY_ON.md)
+- [Report a Bug](https://github.com/sekuterterbang/air-gym-tracker/issues)
+
+---
+
